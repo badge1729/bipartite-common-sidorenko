@@ -1,0 +1,11 @@
+name = "bipartiteCommon"
+version = "0.1.0"
+defaultTargets = ["BipartiteCommon"]
+
+[[require]]
+name = "knrs"
+git = "https://github.com/Yazum/knrs-counterexamples.git"
+rev = "8040d1b0888d44f3245d10b0447358fd2f624605"
+
+[[lean_lib]]
+name = "BipartiteCommon"

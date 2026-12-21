@@ -1,0 +1,16 @@
+'cycleCount' depends on axioms: [propext]
+BipartiteCommon.counterexample :
+  ∃ V x G,
+    G.IsBipartite ∧
+      (∀ (W : KNRSKernels.SymmetricKernel ↑unitInterval),
+          KNRSKernels.IsGraphon W →
+            2 ≤
+              2 ^ G.edgeSet.ncard *
+                (KNRSKernels.kernelDensity G MeasureTheory.volume W +
+                  KNRSKernels.kernelDensity G MeasureTheory.volume { val := fun x y => 1 - W.val x y, symm := ⋯ })) ∧
+        ∃ W,
+          KNRSKernels.IsGraphon W ∧
+            KNRSKernels.kernelDensity G MeasureTheory.volume W <
+              KNRSKernels.kernelMean MeasureTheory.volume W ^ G.edgeSet.ncard
+'BipartiteCommon.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteCommon.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

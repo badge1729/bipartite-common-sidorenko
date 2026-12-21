@@ -1,0 +1,10 @@
+* text=auto
+# Preserve the exact bytes of the packaged Lean sources across platforms.
+*.lean -text diff
+*.svg text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf
+lean-toolchain text eol=lf
+verification/SHA256SUMS text eol=lf
